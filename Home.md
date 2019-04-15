@@ -15,3 +15,5 @@ Welcome to the study wiki!
   * 용어2-1
 # 문서 링크
 [Test] (https://github.com/SeokJunn/study)
+[미생성 문서1] (https://github.com/SeokJunn/study/wiki/미생성)
+[[미생성 문서2]]
